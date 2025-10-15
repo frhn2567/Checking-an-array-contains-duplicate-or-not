@@ -1,0 +1,21 @@
+import java.util.*;
+public class Duplicate
+{
+	public static void main(String[] args) {
+		
+		int arr[]={1,2,3,4,5,6,7};
+		
+		Set<Integer> numset=new HashSet<>();
+		for(int num:arr)
+		{
+		    if(!numset.add(num)){
+		       System.out.println("Array has duplicates elements");
+		       return ;
+		       
+		    }
+		}
+		    System.out.println("All elements are unique");
+		    
+		       
+		}
+}
